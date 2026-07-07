@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para o Meu Docinho <3 </title>
+    <style>
+        /* Estilos Gerais */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #ffe6e6;
+            color: #4a4a4a;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: #ff4d6d;
+            color: white;
+            padding: 50px 20px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        p {
+            font-size: 1.2em;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Seção de Fotos */
+        .galeria {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .foto-placeholder {
+            width: 200px;
+            height: 200px;
+            background-color: #ddd;
+            margin: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            border: 3px solid #ff4d6d;
+            font-weight: bold;
+            color: #888;
+        }
+
+        /* Linha do Tempo */
+        .linha-tempo {
+            text-align: left;
+            margin: 30px auto;
+            max-width: 500px;
+        }
+
+        .item-cronograma {
+            margin-bottom: 15px;
+            border-left: 3px solid #ff4d6d;
+            padding-left: 15px;
+        }
+
+        .data {
+            font-weight: bold;
+            color: #ff4d6d;
+        }
+
+        /* Botão Interativo */
+        .btn-surpresa {
+            background-color: #ff4d6d;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1em;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: 0.3s;
+            margin: 20px 0;
+        }
+
+        .btn-surpresa:hover {
+            background-color: #c9184a;
+            transform: scale(1.05);
+        }
+
+        .mensagem-escondida {
+            display: none;
+            font-size: 1.3em;
+            color: #ff4d6d;
+            font-weight: bold;
+            margin-top: 20px;
+            animation: fadeIn 1s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Para a razão do meu amor crescer ainda mais todos os dias <3 </h1>
+        <p>Um pequeno espaço na internet para lembrar o quanto você é especial, hihihi</p>
+    </header>
+
+    <div class="container">
+        <h2>Nossos Momentos</h2>
+        <p>Cada segundo ao seu lado é um presente!</p>
+        
+        <div class="galeria">
+            <!-- Substitua o texto pelas suas fotos depois -->
+            <div class="foto-placeholder">Sua Foto 1</div>
+            <div class="foto-placeholder">Sua Foto 2</div>
+            <div class="foto-placeholder">Sua Foto 3</div>
+        </div>
+    </div>
+
+    <div class="container">
+        <h2>Nossa História</h2>
+        <div class="linha-tempo">
+            <div class="item-cronograma">
+                <div class="data">14 de Março</div>
+                <div>O dia em que nossos caminhos se cruzaram pela primeira vez :3 </div>
+            </div>
+            <div class="item-cronograma">
+                <div class="data">19 de Março</div>
+                <div>O dia em que me confessei a você (o melhor dia da minha vida!).</div>
+            </div>
+            <div class="item-cronograma">
+                <div class="data">Hoje</div>
+                <div>Meu amor por você continua crescendo cada vez mais!</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <h2>Um Recado Importante</h2>
+        <button class="btn-surpresa" onclick="mostrarMensagem()">Clique Aqui</button>
+        <div id="mensagem" class="mensagem-escondida">
+            Eu amo você hoje, amanhã e para todo o sempre!
+        </div>
+    </div>
+
+    <script>
+        function mostrarMensagem() {
+            var msg = document.getElementById("mensagem");
+            if (msg.style.display === "block") {
+                msg.style.display = "none";
+            } else {
+                msg.style.display = "block";
+            }
+        }
+    </script>
+
+</body>
+</html>
